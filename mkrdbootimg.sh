@@ -31,7 +31,7 @@ cp -p "${BOOT}" "${tmpmeta}"
 # 一度仮の名前で archive の実サイズを求める
 ${TOOL_PAX} -O -w -b8k "${tmpmeta}" "${KERNEL}" > "${tmparchive}"
 
-archive_size=$(stat -f %z "${tmparchive}")
+archive_size=$(${TOOL_STAT} -f %z "${tmparchive}")
 need_size=$((BOOTAREA + archive_size))
 
 # ustarfs の 18KiB window 境界まで切り上げる
