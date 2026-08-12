@@ -119,7 +119,7 @@ Booting rd(0,0,0)
 サーバー側は現状ではデバッグログが垂れ流し状態になります。
 
 ```
-disk image: NetBSD-11.0-news68k-rdboot.img, size=1654784 bytes
+disk image: NetBSD-11.0-news68k-rdboot.img, size=1658880 bytes
 newsrd_bootd: listening SRQ on UDP 3073, RD RPC on UDP 3072
   server_ip=192.168.20.1, rd_unit=0
 SRQ: vers=1 op=1 (from 192.168.20.9:4096), shost=192.168.20.9 dhost=0.0.0.0 unit=0
